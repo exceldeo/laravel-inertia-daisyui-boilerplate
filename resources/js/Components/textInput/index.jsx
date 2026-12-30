@@ -24,7 +24,7 @@ const TextInput = ({
   return (
     <div
       className={cx(
-        'form-control relative h-fit',
+        'relative flex h-fit flex-col',
         full ? 'w-full' : '',
         fit ? 'max-w-full' : '',
         className ?? ''
@@ -32,9 +32,9 @@ const TextInput = ({
     >
       {label ? (
         <label className="py-0.5 px-1" htmlFor={rest.name}>
-          <span className="label-text">{label}</span>
+          <span className="text-sm">{label}</span>
           {rest.required ? (
-            <span className="label-text font-semibold text-error">*</span>
+            <span className="text-sm font-semibold text-error">*</span>
           ) : (
             <></>
           )}
@@ -52,8 +52,8 @@ const TextInput = ({
         <input
           className={cx(
             transparent
-              ? 'input-bordered input border-white bg-transparent text-white placeholder:text-white'
-              : 'input-bordered input',
+              ? 'input border-white bg-transparent text-white placeholder:text-white'
+              : 'input',
             full ? 'w-full' : '',
             fit ? 'max-w-full' : '',
             errorMsg ? 'input-error' : '',
@@ -134,7 +134,7 @@ const TextInput = ({
       )}
       {errorMsg ? (
         <label className="py-0.5 px-1">
-          <span className="label-text text-error">{errorMsg}</span>
+          <span className="text-sm text-error">{errorMsg}</span>
         </label>
       ) : (
         <></>

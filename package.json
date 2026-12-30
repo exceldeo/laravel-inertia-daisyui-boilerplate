@@ -6,13 +6,12 @@
         "build": "vite build"
     },
     "devDependencies": {
+        "@tailwindcss/vite": "^4.3.5",
         "@vitejs/plugin-react": "^6.4.0",
-        "autoprefixer": "^10.4.19",
         "axios": "^1.6.4",
-        "daisyui": "^4.12.10",
+        "daisyui": "^5.8.3",
         "laravel-vite-plugin": "^3.2.2",
-        "postcss": "^8.4.38",
-        "tailwindcss": "^3.4.4",
+        "tailwindcss": "^4.3.5",
         "vite": "^8.4.6"
     },
     "dependencies": {

@@ -5,15 +5,15 @@ A starting point for building Laravel applications with a React frontend, wired 
 ## Tech Stack
 
 - **Backend:** Laravel 13, PHP ^8.3
-- **Frontend:** React 18, Inertia.js (`@inertiajs/react`)
-- **Styling:** Tailwind CSS 3 + daisyUI
-- **Build tool:** Vite
+- **Frontend:** React 19, Inertia.js v2 (`@inertiajs/react`)
+- **Styling:** Tailwind CSS 4 + daisyUI 5 (configured in `resources/css/app.css`)
+- **Build tool:** Vite 8
 
 ## Requirements
 
 - PHP ^8.3
 - Composer
-- Node.js + npm
+- Node.js ^20.19.0 or >=22.12.0, with npm
 
 ## Getting Started
 
